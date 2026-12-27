@@ -194,6 +194,64 @@
 
   var booting = false;
   var bootTimer = 0;
+  function phoneLinks(className) {
+    var phones = [
+      { href: "tel:+77761111140", label: "+7 776 111 1140" },
+      { href: "tel:+77021060110", label: "+7 702 106 0110" },
+    ];
+    var wrap = document.createElement("span");
+    wrap.className = className ? "contact-phones " + className : "contact-phones";
+    phones.forEach(function (phone) {
+      var a = document.createElement("a");
+      a.href = phone.href;
+      a.textContent = phone.label;
+      if (className) a.className = className;
+      wrap.appendChild(a);
+    });
+    return wrap;
+  }
+
+  function applyContacts() {
+    document.querySelectorAll('a[href="tel:+77000000000"]').forEach(function (link) {
+      link.replaceWith(phoneLinks(link.className));
+    });
+
+    var actions = document.querySelector(".FinalCTA-module__95TMWa__actions");
+    if (actions && !actions.querySelector('a[href="tel:+77021060110"]')) {
+      var current = actions.querySelector(".contact-phones, a[href^='tel:']");
+      var phones = phoneLinks("link-line FinalCTA-module__95TMWa__phone");
+      if (current) current.replaceWith(phones);
+      else actions.appendChild(phones);
+    }
+
+    document.querySelectorAll("#contact dt").forEach(function (dt) {
+      var label = (dt.textContent || "").replace(/\s+/g, " ").trim();
+      var dd = dt.parentNode && dt.parentNode.querySelector("dd");
+      if (!dd) return;
+      if (label === "Телефон" && !dd.querySelector('a[href="tel:+77021060110"]')) {
+        dd.classList.add("contact-phones");
+        dd.replaceChildren(phoneLinks("link-line"));
+      }
+      if (label === "Офис") dd.textContent = "Ер Тостык 3, к 7";
+      if (label === "Почта" || label === "WhatsApp") {
+        dt.textContent = "WhatsApp";
+        var chat = document.createElement("a");
+        chat.className = "link-line";
+        chat.href = "https://wa.me/77021060110";
+        chat.target = "_blank";
+        chat.rel = "noopener noreferrer";
+        chat.textContent = "Написать";
+        dd.replaceChildren(chat);
+      }
+    });
+
+    document.querySelectorAll('#contact a[href^="mailto:"]').forEach(function (link) {
+      link.href = "https://wa.me/77021060110";
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+    });
+  }
+
   function boot() {
     if (booting) return;
     booting = true;
@@ -201,6 +259,7 @@
       ensureSection();
       retargetNav();
       applyBrand();
+      applyContacts();
       ensureProject();
     } finally {
       booting = false;

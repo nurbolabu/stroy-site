@@ -377,6 +377,21 @@
   }
 }
 
+.contact-phones {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.FinalCTA-module__95TMWa__actions .contact-phones {
+  gap: 10px;
+}
+
+.Header-module__Af2_WG__sheetFoot .contact-phones a {
+  color: inherit;
+}
+
 @media (max-width: 767px) {
   .brand-logo {
     height: 28px;
