@@ -15,7 +15,7 @@
 }
 
 .company-logo {
-  width: min(280px, 72vw);
+  width: min(320px, 78vw);
   height: auto;
   margin-bottom: 28px;
 }
@@ -177,7 +177,7 @@
 .brand-logo {
   display: block;
   width: auto;
-  height: 36px;
+  height: 40px;
 }
 
 .header-brand .Logo-module__zh8txq__mark,
@@ -520,7 +520,7 @@
 
 @media (max-width: 767px) {
   .brand-logo {
-    height: 28px;
+    height: 30px;
   }
 }
 

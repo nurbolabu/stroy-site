@@ -3,11 +3,11 @@
     '<section id="company" class="company" aria-labelledby="company-title">' +
     '<div class="company-head">' +
     "<div>" +
-    '<img class="company-logo" src="/stroy-site/blackwood-logo.png?v=2" alt="Blackwood" width="638" height="124" />' +
+    '<img class="company-logo" src="/stroy-site/blackwood-logo.svg?v=3" alt="blackwood group" width="171" height="27" />' +
     '<p class="section-label">О компании</p>' +
     '<h2 id="company-title">Команда, которая ведёт объект до ключей</h2>' +
     "</div>" +
-    '<p class="company-lead">В Blackwood более 100 человек. В одной команде работают архитекторы, инженеры и все остальные специалисты, которые нужны для качественного строительства под ключ. Проект, расчёты, площадка и сдача объекта идут без разрыва между подрядчиками.</p>' +
+    '<p class="company-lead">В blackwood group более 100 человек. В одной команде работают архитекторы, инженеры и все остальные специалисты, которые нужны для качественного строительства под ключ. Проект, расчёты, площадка и сдача объекта идут без разрыва между подрядчиками.</p>' +
     "</div>" +
     '<dl class="company-facts">' +
     "<div><dt>100+</dt><dd>человек в команде</dd></div>" +
@@ -33,7 +33,7 @@
     '<article class="company-card">' +
     '<div class="company-card-head"><span class="company-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="18" r="10"></circle><path d="M13 4h6M16 4v4"></path><path d="M16 12.5V18l3.8 2.4"></path></svg></span><span class="company-num">04</span></div>' +
     "<h3>Управление проектом</h3>" +
-    "<p>Держит смету, сроки и связь с заказчиком. Каждый нужный специалист подключается вовремя, ответственность остаётся у Blackwood.</p>" +
+    "<p>Держит смету, сроки и связь с заказчиком. Каждый нужный специалист подключается вовремя, ответственность остаётся у blackwood group.</p>" +
     "</article>" +
     "</div>" +
     '<p class="company-note">Для качественного строительства под ключ мало одной бригады. Поэтому в компании есть проектировщики, инженеры, снабжение, производство работ и сопровождение сдачи — все, кто нужен, чтобы здание было готово к работе.</p>' +
@@ -57,18 +57,32 @@
   function applyBrand() {
     document.querySelectorAll(".Logo-module__zh8txq__logo").forEach(function (logo) {
       logo.classList.add(logo.closest("header") ? "header-brand" : "footer-brand");
-      logo.setAttribute("aria-label", "Blackwood — на главную");
+      logo.setAttribute("aria-label", "blackwood group — на главную");
       var img = logo.querySelector(".brand-logo");
       if (!img) {
         img = document.createElement("img");
         img.className = "brand-logo";
-        img.alt = "Blackwood";
-        img.width = 638;
-        img.height = 124;
         logo.insertBefore(img, logo.firstChild);
       }
-      if (img.getAttribute("src") !== "/stroy-site/blackwood-logo.png?v=2") {
-        img.src = "/stroy-site/blackwood-logo.png?v=2";
+      img.alt = "blackwood group";
+      img.width = 171;
+      img.height = 27;
+      if (img.getAttribute("src") !== "/stroy-site/blackwood-logo.svg?v=3") {
+        img.src = "/stroy-site/blackwood-logo.svg?v=3";
+      }
+    });
+    document.querySelectorAll(".company-logo").forEach(function (img) {
+      img.alt = "blackwood group";
+      img.width = 171;
+      img.height = 27;
+      if (img.getAttribute("src") !== "/stroy-site/blackwood-logo.svg?v=3") {
+        img.src = "/stroy-site/blackwood-logo.svg?v=3";
+      }
+    });
+    document.querySelectorAll(".Footer-module__EZoWya__bottom p").forEach(function (node) {
+      var text = (node.textContent || "").replace(/\s+/g, " ").trim();
+      if (text.indexOf("©") === 0 && text.indexOf("blackwood group") === -1) {
+        node.textContent = "© 2026 blackwood group";
       }
     });
   }
