@@ -103,13 +103,157 @@
     '<p class="aina-project-meta">Алматинская область, Енбекшиказахский район, село Жанашар, улица Олимпиада, 7 · бассейны, бани, проживание</p>' +
     "</div></div></article>";
 
+  var HOUSE_HTML =
+    '<article id="country-house" class="aina-project" data-slider-ready="1" data-portfolio="3">' +
+    '<div class="aina-slider" data-slider>' +
+    '<div class="aina-slider-viewport"><div class="aina-slider-track">' +
+    '<figure class="aina-slide aina-slide-portrait"><img src="/stroy-site/projects/country-house/facade.webp?v=2" alt="Фасад загородного дома" width="1080" height="1350" /></figure>' +
+    '<figure class="aina-slide aina-slide-portrait"><img src="/stroy-site/projects/country-house/terrace.webp?v=2" alt="Терраса и участок загородного дома" width="1080" height="1350" /></figure>' +
+    "</div></div>" +
+    '<button type="button" class="aina-slider-btn aina-slider-prev" aria-label="Предыдущее фото">‹</button>' +
+    '<button type="button" class="aina-slider-btn aina-slider-next" aria-label="Следующее фото">›</button>' +
+    '<div class="aina-slider-dots" role="tablist" aria-label="Фотографии проекта"></div>' +
+    "</div>" +
+    '<div class="aina-project-foot"><h3>Загородный дом</h3><p>Частный дом с панорамным остеклением и террасами</p>' +
+    '<button type="button" class="btn btn-outline" data-project-open>Подробнее</button></div>' +
+    '<div class="aina-modal" hidden><div class="aina-modal-backdrop" data-project-close></div>' +
+    '<div class="aina-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="house-modal-title">' +
+    '<button type="button" class="aina-modal-close" data-project-close aria-label="Закрыть">×</button>' +
+    '<p class="Projects-module__K3d-Xa__type"><span>02</span>Загородный дом</p>' +
+    '<h3 id="house-modal-title">Загородный дом</h3>' +
+    "<p>Загородный дом с панорамным остеклением, террасами и архитектурной подсветкой. Светлые интерьеры, выход на террасу и благоустроенный участок рассчитаны на круглогодичное проживание.</p>" +
+    '<p class="aina-project-meta">Частный дом · остекление, террасы, благоустройство</p>' +
+    "</div></div></article>";
+
+  var BC_HTML =
+    '<article id="business-center" class="aina-project" data-slider-ready="1" data-portfolio="4">' +
+    '<div class="aina-slider" data-slider>' +
+    '<div class="aina-slider-viewport"><div class="aina-slider-track">' +
+    '<figure class="aina-slide"><img src="/stroy-site/projects/business-center/bc-exterior.webp?v=3" alt="Фасад бизнес-центра" width="1280" height="720" /></figure>' +
+    '<figure class="aina-slide"><img src="/stroy-site/projects/business-center/bc-entrance.webp?v=3" alt="Входная группа бизнес-центра" width="1280" height="720" /></figure>' +
+    "</div></div>" +
+    '<button type="button" class="aina-slider-btn aina-slider-prev" aria-label="Предыдущее фото">‹</button>' +
+    '<button type="button" class="aina-slider-btn aina-slider-next" aria-label="Следующее фото">›</button>' +
+    '<div class="aina-slider-dots" role="tablist" aria-label="Фотографии проекта"></div>' +
+    "</div>" +
+    '<div class="aina-project-foot"><h3>Бизнес-центр</h3><p>Офисное здание с подиумом и входной группой</p>' +
+    '<button type="button" class="btn btn-outline" data-project-open>Подробнее</button></div>' +
+    '<div class="aina-modal" hidden><div class="aina-modal-backdrop" data-project-close></div>' +
+    '<div class="aina-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="bc-modal-title">' +
+    '<button type="button" class="aina-modal-close" data-project-close aria-label="Закрыть">×</button>' +
+    '<p class="Projects-module__K3d-Xa__type"><span>03</span>Бизнес-центр</p>' +
+    '<h3 id="bc-modal-title">Бизнес-центр</h3>' +
+    "<p>Бизнес-центр с подиумом, входной группой и офисными этажами. Перед зданием — благоустроенная территория и удобный подъезд.</p>" +
+    '<p class="aina-project-meta">Коммерческая недвижимость · офисы, входная группа</p>' +
+    "</div></div></article>";
+
+  var MALL_HTML =
+    '<article id="mall" class="aina-project" data-slider-ready="1" data-portfolio="3">' +
+    '<div class="aina-slider" data-slider>' +
+    '<div class="aina-slider-viewport"><div class="aina-slider-track">' +
+    '<figure class="aina-slide"><img src="/stroy-site/projects/mall/exterior.webp?v=2" alt="Фасад торгового центра" width="1280" height="720" /></figure>' +
+    '<figure class="aina-slide"><img src="/stroy-site/projects/mall/entrance.webp?v=2" alt="Вход в торговый центр" width="1280" height="720" /></figure>' +
+    '<figure class="aina-slide"><img src="/stroy-site/projects/mall/atrium.webp?v=2" alt="Атриум торгового центра" width="1280" height="720" /></figure>' +
+    '<figure class="aina-slide"><img src="/stroy-site/projects/mall/gallery.webp?v=2" alt="Галерея торгового центра" width="1280" height="720" /></figure>' +
+    "</div></div>" +
+    '<button type="button" class="aina-slider-btn aina-slider-prev" aria-label="Предыдущее фото">‹</button>' +
+    '<button type="button" class="aina-slider-btn aina-slider-next" aria-label="Следующее фото">›</button>' +
+    '<div class="aina-slider-dots" role="tablist" aria-label="Фотографии проекта"></div>' +
+    "</div>" +
+    '<div class="aina-project-foot"><h3>Торговый центр</h3><p>Торговый центр с атриумом, галереями и входной группой</p>' +
+    '<button type="button" class="btn btn-outline" data-project-open>Подробнее</button></div>' +
+    '<div class="aina-modal" hidden><div class="aina-modal-backdrop" data-project-close></div>' +
+    '<div class="aina-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="mall-modal-title">' +
+    '<button type="button" class="aina-modal-close" data-project-close aria-label="Закрыть">×</button>' +
+    '<p class="Projects-module__K3d-Xa__type"><span>04</span>Торговый центр</p>' +
+    '<h3 id="mall-modal-title">Торговый центр</h3>' +
+    "<p>Торговый центр со стеклянным атриумом, галереями и входной группой. Внутри — торговые этажи с общими зонами, а перед зданием — благоустроенная площадь.</p>" +
+    '<p class="aina-project-meta">Коммерческая недвижимость · атриум, галереи, входная группа</p>' +
+    "</div></div></article>";
+
+  var WAREHOUSE_HTML =
+    '<article id="warehouse" class="aina-project" data-slider-ready="1" data-portfolio="5">' +
+    '<div class="aina-slider" data-slider>' +
+    '<div class="aina-slider-viewport"><div class="aina-slider-track">' +
+    '<figure class="aina-slide"><img src="/stroy-site/projects/warehouse/exterior.webp" alt="Фасад складского комплекса" width="1280" height="720" /></figure>' +
+    '<figure class="aina-slide"><img src="/stroy-site/projects/warehouse/docks.webp" alt="Погрузочная зона складского комплекса" width="1280" height="720" /></figure>' +
+    "</div></div>" +
+    '<button type="button" class="aina-slider-btn aina-slider-prev" aria-label="Предыдущее фото">‹</button>' +
+    '<button type="button" class="aina-slider-btn aina-slider-next" aria-label="Следующее фото">›</button>' +
+    '<div class="aina-slider-dots" role="tablist" aria-label="Фотографии проекта"></div>' +
+    "</div>" +
+    '<div class="aina-project-foot"><h3>Складской комплекс</h3><p>Склад с административным блоком и погрузочной зоной</p>' +
+    '<button type="button" class="btn btn-outline" data-project-open>Подробнее</button></div>' +
+    '<div class="aina-modal" hidden><div class="aina-modal-backdrop" data-project-close></div>' +
+    '<div class="aina-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="warehouse-modal-title">' +
+    '<button type="button" class="aina-modal-close" data-project-close aria-label="Закрыть">×</button>' +
+    '<p class="Projects-module__K3d-Xa__type"><span>05</span>Складской комплекс</p>' +
+    '<h3 id="warehouse-modal-title">Складской комплекс</h3>' +
+    "<p>Складской комплекс с административным блоком, погрузочными доками и высоким складским залом. На территории — площадка для манёвра транспорта и запас под расширение.</p>" +
+    '<p class="aina-project-meta">Производство и логистика · склад, АБК, погрузочная зона</p>' +
+    "</div></div></article>";
+
+  function fillModalGallery(root) {
+    var dialog = root.querySelector(".aina-modal-dialog");
+    if (!dialog || dialog.querySelector(".aina-modal-gallery")) return;
+    var gallery = document.createElement("div");
+    gallery.className = "aina-modal-gallery";
+    root.querySelectorAll(".aina-slide img").forEach(function (img) {
+      var copy = document.createElement("img");
+      copy.src = img.getAttribute("src");
+      copy.alt = img.getAttribute("alt") || "";
+      gallery.appendChild(copy);
+    });
+    var title = dialog.querySelector("h3");
+    if (title) title.insertAdjacentElement("afterend", gallery);
+    else dialog.appendChild(gallery);
+  }
+
+  function ensureNamedProject(id, html, afterId) {
+    var current = document.getElementById(id);
+    var portfolio = current && current.getAttribute("data-portfolio");
+    if ((id === "business-center" || id === "warehouse") && current && current.querySelectorAll(".aina-slide").length !== 2) {
+      current.outerHTML = html;
+      return document.getElementById(id);
+    }
+    if (current && current.querySelector("[data-slider]") && (portfolio === "3" || portfolio === "4" || portfolio === "5")) return current;
+    if (current) current.outerHTML = html;
+    else {
+      var anchor = afterId ? document.getElementById(afterId) : null;
+      var grid = document.querySelector("#projects .Projects-module__K3d-Xa__grid");
+      if (anchor) anchor.insertAdjacentHTML("afterend", html);
+      else if (grid) grid.insertAdjacentHTML("beforebegin", html);
+    }
+    return document.getElementById(id);
+  }
+
+  function trimPortfolioGrid() {
+    var grid = document.querySelector("#projects .Projects-module__K3d-Xa__grid");
+    if (!grid) return;
+    grid.querySelectorAll("h3").forEach(function (title) {
+      var text = title.textContent || "";
+      if (
+        text.indexOf("Бизнес-центр") !== -1 ||
+        text.indexOf("Складской комплекс") !== -1 ||
+        text.indexOf("Жилой квартал") !== -1
+      ) {
+        var item = title.closest("li");
+        if (item) item.remove();
+      }
+    });
+    var leftover = grid.querySelectorAll("li").length;
+    grid.hidden = leftover === 0;
+    var more = document.querySelector("#projects .Projects-module__K3d-Xa__more");
+    if (more) more.hidden = leftover === 0;
+  }
+
   function ensureProject() {
     var grid = document.querySelector("#projects .Projects-module__K3d-Xa__grid");
     if (!grid) return;
     var note = document.querySelector("#projects .Projects-module__K3d-Xa__note");
     if (note) {
       note.textContent =
-        "Реализованный объект и типы зданий, с которыми работает Blackwood.";
+        "Курорт, загородный дом, бизнес-центр, торговый центр и складской комплекс.";
     }
     var current = document.getElementById("aina-lake");
     if (!current) {
@@ -117,11 +261,15 @@
     } else if (!current.querySelector("[data-slider]")) {
       current.outerHTML = PROJECT_HTML;
     }
-    initProjectUi();
+    ensureNamedProject("country-house", HOUSE_HTML, "aina-lake");
+    ensureNamedProject("business-center", BC_HTML, "country-house");
+    ensureNamedProject("mall", MALL_HTML, "business-center");
+    ensureNamedProject("warehouse", WAREHOUSE_HTML, "mall");
+    trimPortfolioGrid();
+    document.querySelectorAll("#projects .aina-project").forEach(initProjectUi);
   }
 
-  function initProjectUi() {
-    var root = document.getElementById("aina-lake");
+  function initProjectUi(root) {
     if (!root || root.dataset.uiBound === "1") return;
     root.dataset.uiBound = "1";
 
@@ -173,7 +321,9 @@
 
     go(0);
 
-    var modal = document.getElementById("aina-modal");
+    fillModalGallery(root);
+
+    var modal = root.querySelector(".aina-modal");
     function openModal() {
       modal.hidden = false;
       document.body.style.overflow = "hidden";
@@ -183,14 +333,22 @@
       modal.hidden = true;
       document.body.style.overflow = "";
     }
-    root.querySelector("[data-aina-open]").addEventListener("click", openModal);
-    modal.querySelectorAll("[data-aina-close]").forEach(function (el) {
+    var openBtn = root.querySelector("[data-project-open], [data-aina-open]");
+    if (openBtn) openBtn.addEventListener("click", openModal);
+    modal.querySelectorAll("[data-project-close], [data-aina-close]").forEach(function (el) {
       el.addEventListener("click", closeModal);
     });
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && !modal.hidden) closeModal();
-    });
   }
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key !== "Escape") return;
+    document.querySelectorAll(".aina-modal").forEach(function (modal) {
+      if (!modal.hidden) {
+        modal.hidden = true;
+        document.body.style.overflow = "";
+      }
+    });
+  });
 
   var booting = false;
   var bootTimer = 0;
@@ -232,7 +390,7 @@
         dd.classList.add("contact-phones");
         dd.replaceChildren(phoneLinks("link-line"));
       }
-      if (label === "Офис") dd.textContent = "Ер Тостык 3, к 7";
+      if (label === "Офис") dd.textContent = "Республика Казахстан, город Алматы, улица Ер Тостык 3, к 7";
       if (label === "Почта" || label === "WhatsApp") {
         dt.textContent = "WhatsApp";
         var chat = document.createElement("a");
@@ -240,7 +398,7 @@
         chat.href = "https://wa.me/77021060110";
         chat.target = "_blank";
         chat.rel = "noopener noreferrer";
-        chat.textContent = "Написать";
+        chat.textContent = "Написать в WhatsApp";
         dd.replaceChildren(chat);
       }
     });
@@ -249,6 +407,41 @@
       link.href = "https://wa.me/77021060110";
       link.target = "_blank";
       link.rel = "noopener noreferrer";
+    });
+  }
+
+  function ensureContactWidget() {
+    if (document.querySelector("[data-contact-widget]")) return;
+    var widget = document.createElement("div");
+    widget.className = "contact-widget";
+    widget.setAttribute("data-contact-widget", "");
+    widget.innerHTML =
+      '<div class="contact-widget-menu" hidden>' +
+      '<a class="contact-widget-action" href="tel:+77761111140">Позвонить · +7 776 111 1140</a>' +
+      '<a class="contact-widget-action" href="tel:+77021060110">Позвонить · +7 702 106 0110</a>' +
+      '<a class="contact-widget-action contact-widget-whatsapp" href="https://wa.me/77021060110" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>' +
+      "</div>" +
+      '<button type="button" class="contact-widget-toggle" aria-expanded="false" aria-label="Связаться">' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.33 4.94L2 22l5.39-1.41a10 10 0 0 0 4.65 1.18h.01c5.46 0 9.89-4.4 9.89-9.84C21.94 6.4 17.5 2 12.04 2zm5.75 13.99c-.24.68-1.4 1.25-1.94 1.33-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.93-4.36-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35h.55c.17 0 .41-.07.64.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.3.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.28.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.19.73-.85.93-1.14.2-.29.39-.24.66-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>' +
+      "</button>";
+    document.body.appendChild(widget);
+
+    var toggle = widget.querySelector(".contact-widget-toggle");
+    var menu = widget.querySelector(".contact-widget-menu");
+    function setOpen(open) {
+      widget.classList.toggle("is-open", open);
+      menu.hidden = !open;
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Закрыть меню связи" : "Связаться");
+    }
+    toggle.addEventListener("click", function () {
+      setOpen(menu.hidden);
+    });
+    document.addEventListener("click", function (event) {
+      if (!widget.contains(event.target)) setOpen(false);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") setOpen(false);
     });
   }
 
@@ -261,6 +454,7 @@
       applyBrand();
       applyContacts();
       ensureProject();
+      ensureContactWidget();
     } finally {
       booting = false;
     }
