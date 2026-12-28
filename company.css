@@ -524,6 +524,41 @@
   }
 }
 
+@media (max-width: 767px) {
+  #projects {
+    padding-bottom: 0;
+  }
+
+  #projects .aina-project {
+    margin-bottom: 0;
+    padding-bottom: 40px;
+  }
+
+  #projects .aina-project + .aina-project {
+    padding-top: 40px;
+  }
+
+  #metal-construction {
+    position: relative;
+    padding-top: 40px;
+    border-top: 0;
+  }
+
+  #metal-construction::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: var(--gutter);
+    right: var(--gutter);
+    height: 1px;
+    background: var(--accent);
+  }
+
+  #metal-construction .MetalConstruction-module__acQdSq__intro {
+    padding-top: 0;
+  }
+}
+
 @media (max-width: 600px) {
   .company-facts,
   .company-grid {
