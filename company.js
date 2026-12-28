@@ -459,6 +459,99 @@
     });
   }
 
+  var CITY_HTML =
+    '<section id="city-statement" class="city-statement" aria-labelledby="city-statement-title">' +
+    '<div class="city-statement-frame">' +
+    '<span class="city-statement-edge city-statement-edge-t" aria-hidden="true"></span>' +
+    '<span class="city-statement-edge city-statement-edge-r" aria-hidden="true"></span>' +
+    '<span class="city-statement-edge city-statement-edge-b" aria-hidden="true"></span>' +
+    '<span class="city-statement-edge city-statement-edge-l" aria-hidden="true"></span>' +
+    '<h2 id="city-statement-title">' +
+    "<span><span>Мы строим</span></span>" +
+    "<span><span>будущее</span></span>" +
+    '<span class="is-gold"><span>города Алматы</span></span>' +
+    "</h2>" +
+    '<div class="city-statement-action">' +
+    '<a class="btn btn-primary" href="#contact">Обсудить проект <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"></path></svg></a>' +
+    "</div></div></section>";
+
+  var cityScrollBound = false;
+
+  function cityProgress(block) {
+    var rect = block.getBoundingClientRect();
+    var vh = window.innerHeight || 1;
+    var enter = vh * 0.88;
+    var holdTop = vh * 0.38;
+    var leave = vh * 0.18;
+    var p = 0;
+    if (rect.top >= enter) p = 0;
+    else if (rect.top > holdTop) p = (enter - rect.top) / (enter - holdTop);
+    else if (rect.bottom > leave) p = 1;
+    else p = Math.max(0, rect.bottom / leave);
+    return Math.max(0, Math.min(1, p));
+  }
+
+  function drawPart(progress, start) {
+    return Math.max(0, Math.min(1, (progress - start) / 0.25));
+  }
+
+  function updateCityStatement() {
+    var block = document.getElementById("city-statement");
+    if (!block) return;
+    var reduced =
+      document.documentElement.dataset.motion === "reduced" ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var p = reduced ? 1 : cityProgress(block);
+    var text = reduced ? 1 : Math.max(0, Math.min(1, (p - 0.38) / 0.62));
+    block.style.setProperty("--p", p.toFixed(3));
+    block.style.setProperty("--draw-t", drawPart(p, 0).toFixed(3));
+    block.style.setProperty("--draw-r", drawPart(p, 0.25).toFixed(3));
+    block.style.setProperty("--draw-b", drawPart(p, 0.5).toFixed(3));
+    block.style.setProperty("--draw-l", drawPart(p, 0.75).toFixed(3));
+    block.style.setProperty("--text", text.toFixed(3));
+    block.classList.toggle("is-ready", text > 0.85);
+  }
+
+  function bindCityStatement() {
+    if (cityScrollBound) {
+      updateCityStatement();
+      return;
+    }
+    cityScrollBound = true;
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(function () {
+        ticking = false;
+        updateCityStatement();
+      });
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    updateCityStatement();
+  }
+
+  function ensureCityStatement() {
+    var metal = document.getElementById("metal-construction");
+    if (!metal || !metal.parentNode) return;
+    var block = document.getElementById("city-statement");
+    if (
+      !block ||
+      block.querySelector(".city-statement-square") ||
+      !block.querySelector(".city-statement-frame") ||
+      !block.querySelector(".city-statement-action") ||
+      (block.textContent || "").indexOf("Мы строим") === -1
+    ) {
+      if (block) block.outerHTML = CITY_HTML;
+      else metal.insertAdjacentHTML("beforebegin", CITY_HTML);
+      block = document.getElementById("city-statement");
+    } else if (block.nextElementSibling !== metal) {
+      metal.parentNode.insertBefore(block, metal);
+    }
+    bindCityStatement();
+  }
+
   function boot() {
     if (booting) return;
     booting = true;
@@ -468,6 +561,7 @@
       applyBrand();
       applyContacts();
       ensureProject();
+      ensureCityStatement();
       ensureContactWidget();
     } finally {
       booting = false;
