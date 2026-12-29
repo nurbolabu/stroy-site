@@ -191,6 +191,30 @@
   margin: 0 0 clamp(48px, 6vw, 80px);
 }
 
+.aina-project-foot {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.aina-project-foot h3 {
+  margin: 0;
+  font-size: var(--fs-h2);
+  font-weight: 400;
+  line-height: var(--lh-h2);
+  letter-spacing: var(--ls-h2);
+}
+
+.aina-project-foot p {
+  max-width: 36em;
+  margin: 0;
+  color: var(--text-2);
+  font-size: var(--fs-body);
+  line-height: 1.55;
+}
+
 .aina-slider {
   position: relative;
   box-sizing: border-box;
@@ -244,12 +268,36 @@
 
 @media (min-width: 768px) {
   #projects .aina-project {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: clamp(28px, 4vw, 72px);
+    align-items: center;
     scroll-margin-top: calc(var(--header-h) + 12px);
   }
 
   #projects .aina-slider {
     width: min(100%, calc(100svh - var(--header-h) - 8rem));
     margin-inline: auto;
+    order: 2;
+  }
+
+  #projects .aina-project-foot {
+    order: 1;
+    margin-top: 0;
+    max-width: 28em;
+    justify-self: start;
+  }
+
+  #projects .aina-project-media-start .aina-slider {
+    order: 1;
+  }
+
+  #projects .aina-project-media-start .aina-project-foot {
+    order: 2;
+  }
+
+  #projects .aina-project > .aina-modal {
+    grid-column: 1 / -1;
   }
 }
 
@@ -355,30 +403,6 @@
 
 .aina-slider-dot.is-active {
   background: var(--accent-2);
-}
-
-.aina-project-foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 20px 32px;
-  margin-top: 28px;
-}
-
-.aina-project-foot h3 {
-  margin: 0 0 8px;
-  font-size: var(--fs-h2);
-  font-weight: 400;
-  line-height: var(--lh-h2);
-  letter-spacing: var(--ls-h2);
-}
-
-.aina-project-foot p {
-  max-width: 36em;
-  color: var(--text-2);
-  font-size: var(--fs-body);
-  line-height: 1.55;
 }
 
 .aina-modal[hidden] {
@@ -589,11 +613,6 @@
   .aina-slider-btn {
     width: 40px;
     height: 40px;
-  }
-
-  .aina-project-foot {
-    align-items: flex-start;
-    flex-direction: column;
   }
 
   .aina-modal-dialog {
