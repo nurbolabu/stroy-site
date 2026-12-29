@@ -239,6 +239,18 @@
 
 .aina-slide video {
   background: #12161c;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  #projects .aina-project {
+    scroll-margin-top: calc(var(--header-h) + 12px);
+  }
+
+  #projects .aina-slider {
+    width: min(100%, calc(100svh - var(--header-h) - 8rem));
+    margin-inline: auto;
+  }
 }
 
 .aina-slide-play {
