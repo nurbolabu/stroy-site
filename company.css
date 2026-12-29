@@ -907,3 +907,51 @@
     margin-top: 32px;
   }
 }
+
+@media (min-width: 768px) {
+  #projects {
+    padding-bottom: clamp(36px, 3.6vw, 56px);
+  }
+
+  #projects .aina-project:last-of-type {
+    margin-bottom: 0;
+  }
+
+  .city-statement {
+    padding: clamp(28px, 3.2vw, 48px) var(--gutter);
+  }
+
+  .city-statement-frame {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(20px, 2.8vw, 40px);
+    width: min(1180px, 100%);
+    padding: clamp(22px, 2.2vw, 32px) clamp(24px, 2.8vw, 40px);
+  }
+
+  .city-statement h2 {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: clamp(20px, 2.15vw, 34px);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  .city-statement h2 span {
+    display: inline-block;
+    vertical-align: bottom;
+  }
+
+  .city-statement h2 span + span {
+    margin-left: 0.28em;
+  }
+
+  .city-statement-action {
+    flex: 0 0 auto;
+    justify-content: flex-end;
+    margin-top: 0;
+  }
+}
