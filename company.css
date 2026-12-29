@@ -230,6 +230,22 @@
   object-position: center 42%;
 }
 
+#aina-lake .aina-slide img {
+  object-position: center 62%;
+}
+
+#aina-lake .aina-slide-facade img {
+  object-position: 58% 42%;
+}
+
+#aina-lake .aina-slide-portrait img {
+  object-position: center 48%;
+}
+
+#aina-lake .aina-slide-pool img {
+  object-position: center 50%;
+}
+
 #warehouse .aina-slide img {
   object-position: center 38%;
 }
@@ -356,6 +372,22 @@
   object-fit: cover;
   object-position: center;
   background: #12161c;
+}
+
+.aina-modal-gallery img[src*="aina-lake/pool-yurts"] {
+  object-position: center 62%;
+}
+
+.aina-modal-gallery img[src*="aina-lake/facade"] {
+  object-position: 58% 42%;
+}
+
+.aina-modal-gallery img[src*="aina-lake/restaurant"] {
+  object-position: center 48%;
+}
+
+.aina-modal-gallery img[src*="aina-lake/pool-rail"] {
+  object-position: center 50%;
 }
 
 .aina-modal-close {

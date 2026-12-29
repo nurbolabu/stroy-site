@@ -92,11 +92,10 @@
     '<div class="aina-slider" data-slider>' +
     '<div class="aina-slider-viewport">' +
     '<div class="aina-slider-track">' +
-    '<figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/pool-main.webp" alt="Тёплый бассейн Aina Lake" width="720" height="960" /></figure>' +
-    '<figure class="aina-slide aina-slide-map"><img src="/stroy-site/projects/aina-lake/map.webp" alt="Карта зоны отдыха Aina Lake" width="1800" height="1189" /></figure>' +
-    '<figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/yurt.webp" alt="Юрты у бассейна зимой" width="960" height="1200" /></figure>' +
-    '<figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/barn.webp" alt="Барнхаусы Aina Lake" width="720" height="960" /></figure>' +
-    '<figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/interior.webp" alt="Интерьер зоны отдыха Aina Lake" width="1200" height="675" /></figure>' +
+    '<figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/pool-yurts.webp" alt="Открытый бассейн Aina Lake с белыми юртами и навесами" width="1024" height="766" /></figure>' +
+    '<figure class="aina-slide aina-slide-facade"><img src="/stroy-site/projects/aina-lake/facade.webp" alt="Фасад Aina Lake с золотой вывеской resort and spa" width="1400" height="1244" /></figure>' +
+    '<figure class="aina-slide aina-slide-portrait"><img src="/stroy-site/projects/aina-lake/restaurant.webp" alt="Интерьер ресторана Aina Lake" width="768" height="1024" /></figure>' +
+    '<figure class="aina-slide aina-slide-portrait aina-slide-pool"><img src="/stroy-site/projects/aina-lake/pool-rail.webp" alt="Бассейн Aina Lake с поручнем, шезлонгами и белой юртой" width="1200" height="1600" /></figure>' +
     "</div></div>" +
     '<button type="button" class="aina-slider-btn aina-slider-prev" aria-label="Предыдущее фото">‹</button>' +
     '<button type="button" class="aina-slider-btn aina-slider-next" aria-label="Следующее фото">›</button>' +
