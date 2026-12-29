@@ -193,6 +193,10 @@
 
 .aina-slider {
   position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
   border: 1px solid var(--line);
   background: #12161c;
   overflow: hidden;
@@ -200,17 +204,23 @@
 
 .aina-slider-viewport {
   overflow: hidden;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
 }
 
 .aina-slider-track {
   display: flex;
+  height: 100%;
   transition: transform 0.55s var(--ease);
 }
 
 .aina-slide {
   flex: 0 0 100%;
   margin: 0;
-  height: min(68vh, 640px);
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
   background: #12161c;
 }
 
@@ -219,6 +229,7 @@
 }
 
 .aina-slide img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -367,8 +378,10 @@
 }
 
 .aina-modal-gallery img {
+  display: block;
   width: 100%;
-  height: 220px;
+  height: auto;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center;
   background: #12161c;
@@ -426,10 +439,6 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .aina-slide {
-    height: min(62vh, 520px);
-  }
-
   .aina-slider-btn {
     width: 40px;
     height: 40px;
@@ -449,7 +458,8 @@
   }
 
   .aina-modal-gallery img {
-    height: 200px;
+    height: auto;
+    aspect-ratio: 1 / 1;
   }
 }
 
