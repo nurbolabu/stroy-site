@@ -88,33 +88,7 @@
   }
 
   var PROJECT_HTML =
-    '<article id="aina-lake" class="aina-project" data-slider-ready="1">' +
-    '<div class="aina-slider" data-slider>' +
-    '<div class="aina-slider-viewport">' +
-    '<div class="aina-slider-track">' +
-    '<figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/pool-yurts.webp" alt="Открытый бассейн Aina Lake с белыми юртами и навесами" width="1024" height="766" /></figure>' +
-    '<figure class="aina-slide aina-slide-facade"><img src="/stroy-site/projects/aina-lake/facade.webp" alt="Фасад Aina Lake с золотой вывеской resort and spa" width="1400" height="1244" /></figure>' +
-    '<figure class="aina-slide aina-slide-portrait"><img src="/stroy-site/projects/aina-lake/restaurant.webp" alt="Интерьер ресторана Aina Lake" width="768" height="1024" /></figure>' +
-    '<figure class="aina-slide aina-slide-portrait aina-slide-pool"><img src="/stroy-site/projects/aina-lake/pool-rail.webp" alt="Бассейн Aina Lake с поручнем, шезлонгами и белой юртой" width="1200" height="1600" /></figure>' +
-    "</div></div>" +
-    '<button type="button" class="aina-slider-btn aina-slider-prev" aria-label="Предыдущее фото">‹</button>' +
-    '<button type="button" class="aina-slider-btn aina-slider-next" aria-label="Следующее фото">›</button>' +
-    '<div class="aina-slider-dots" role="tablist" aria-label="Фотографии проекта"></div>' +
-    "</div>" +
-    '<div class="aina-project-foot">' +
-    "<h3>Aina Lake</h3>" +
-    "<p>Алматинская область, Енбекшиказахский район, село Жанашар, улица Олимпиада, 7</p>" +
-    '<button type="button" class="btn btn-outline" data-aina-open>Подробнее</button>' +
-    "</div>" +
-    '<div class="aina-modal" id="aina-modal" hidden>' +
-    '<div class="aina-modal-backdrop" data-aina-close></div>' +
-    '<div class="aina-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="aina-modal-title">' +
-    '<button type="button" class="aina-modal-close" data-aina-close aria-label="Закрыть">×</button>' +
-    '<p class="Projects-module__K3d-Xa__type"><span>01</span>Загородный курорт</p>' +
-    '<h3 id="aina-modal-title">Aina Lake</h3>' +
-    "<p>Загородный курорт с тёплыми бассейнами в 50 км от Алматы. На территории — горячие бассейны под открытым небом, бани на дровах, чаны у озера, юрты, коттеджи, барнхаусы и ресторан.</p>" +
-    '<p class="aina-project-meta">Алматинская область, Енбекшиказахский район, село Жанашар, улица Олимпиада, 7 · бассейны, бани, проживание</p>' +
-    "</div></div></article>";
+    '<article id="aina-lake" class="aina-project" data-slider-ready="1"><div class="aina-slider" data-slider><div class="aina-slider-viewport"><div class="aina-slider-track"><figure class="aina-slide aina-slide-video"><video src="/stroy-site/projects/aina-lake/source/aina-loop.mp4" poster="/stroy-site/projects/aina-lake/source/aina-loop.webp" muted loop playsinline controls preload="metadata" data-autoplay="1" aria-label="Готовый курорт Aina Lake с воздуха: бассейны, зонты и юрты"></video></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-pool-after.webp" alt="Готовый бассейн с водой и здание курорта" width="1080" height="1350"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-pool-before.webp" alt="Бетонная чаша бассейна и металлокаркас на стройке" width="1080" height="1350"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-wall-after.webp" alt="Готовый светлый фасад с изогнутым карнизом" width="1080" height="1350"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-wall-before.webp" alt="Стена в строительных лесах, окна только установлены" width="1080" height="1350"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-karkas.webp" alt="Металлокаркас Aina Lake" width="1080" height="1440"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-beton.webp" alt="Бетонные работы и чаша бассейна Aina Lake" width="1080" height="1440"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-kladka.webp" alt="Кладка стен внутри каркаса Aina Lake" width="1080" height="1440"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-okna.webp" alt="Остекление Aina Lake: профиль Therminal и стеклопакеты" width="1080" height="1440"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-fasad.webp" alt="Фасад Aina Lake с рельефной облицовкой" width="1080" height="1440"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-g-terrace.webp" alt="Изогнутый витраж ресторана и столики на террасе" width="1080" height="1440"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-g-entrance.webp" alt="Главный вход с вывеской Aina Lake и стеклянными дверями" width="1080" height="1440"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-g-corner.webp" alt="Угловое остекление на верхнем этаже" width="1080" height="1440"/></figure><figure class="aina-slide"><img src="/stroy-site/projects/aina-lake/source/aina-g-pool.webp" alt="Лежаки у бассейна" width="1080" height="1440"/></figure><figure class="aina-slide aina-slide-video"><video src="/stroy-site/projects/aina-lake/source/aina-final.mp4" poster="/stroy-site/projects/aina-lake/source/aina-final.webp" muted playsinline controls preload="none" aria-label="Витражи, двери и перила"></video></figure><figure class="aina-slide aina-slide-video"><video src="/stroy-site/projects/aina-lake/source/aina-tour.mp4" poster="/stroy-site/projects/aina-lake/source/aina-tour.webp" muted playsinline controls preload="none" aria-label="Прогулка по курорту"></video></figure><figure class="aina-slide aina-slide-video"><video src="/stroy-site/projects/aina-lake/source/aina-video.mp4" poster="/stroy-site/projects/aina-lake/source/aina-video.webp" muted playsinline controls preload="none" aria-label="Как шла стройка"></video></figure></div></div><button type="button" class="aina-slider-btn aina-slider-prev" aria-label="Предыдущее фото">‹</button><button type="button" class="aina-slider-btn aina-slider-next" aria-label="Следующее фото">›</button><div class="aina-slider-dots" role="tablist" aria-label="Фотографии проекта"></div></div><div class="aina-project-foot"><h3>Aina Lake</h3><p>Курорт и спа, 1200 м² витражей. Построили и остеклили одной командой.</p><button type="button" class="btn btn-outline" data-aina-open>Подробнее</button></div><div class="aina-modal" id="aina-modal" hidden><div class="aina-modal-backdrop" data-aina-close></div><div class="aina-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="aina-modal-title"><button type="button" class="aina-modal-close" data-aina-close aria-label="Закрыть">×</button><p class="Projects-module__K3d-Xa__type"><span>01</span>Курорт и спа</p><h3 id="aina-modal-title">Aina Lake: от металлокаркаса до фасада</h3><p>Курорт и спа, 1200 м² витражей. Построили и остеклили одной командой.</p><p><a class="btn btn-outline" href="https://wa.me/77761111140?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D0%BB%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%20Aina%20Lake%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%81%D0%B2%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener noreferrer">Обсудить свой объект</a></p><dl class="aina-modal-facts"><div><dt>1200 м²</dt><dd>витражей</dd></div><div><dt>100 м²</dt><dd>стеклянных перил</dd></div><div><dt>200+</dt><dd>человек на площадке</dd></div></dl><h4>До и после</h4><p>Потяните линию, чтобы сравнить.</p><div class="aina-modal-pairs"><figure><img src="/stroy-site/projects/aina-lake/source/aina-pool-before.webp" alt="Бетонная чаша бассейна и металлокаркас на стройке" width="1080" height="1350"/><img src="/stroy-site/projects/aina-lake/source/aina-pool-after.webp" alt="Готовый бассейн с водой и здание курорта" width="1080" height="1350"/><figcaption>Бассейн · до и после</figcaption></figure><figure><img src="/stroy-site/projects/aina-lake/source/aina-wall-before.webp" alt="Стена в строительных лесах, окна только установлены" width="1080" height="1350"/><img src="/stroy-site/projects/aina-lake/source/aina-wall-after.webp" alt="Готовый светлый фасад с изогнутым карнизом" width="1080" height="1350"/><figcaption>Фасад и окна · до и после</figcaption></figure></div><h4>Что сделали на объекте</h4><ol class="aina-modal-stages"><li><img src="/stroy-site/projects/aina-lake/source/aina-karkas.webp" alt="" width="1080" height="1440"/><div><strong>Металлокаркас</strong><p>Несущие конструкции всех блоков.</p></div></li><li><img src="/stroy-site/projects/aina-lake/source/aina-beton.webp" alt="" width="1080" height="1440"/><div><strong>Бетонные работы</strong><p>Армирование и чаша бассейна.</p></div></li><li><img src="/stroy-site/projects/aina-lake/source/aina-kladka.webp" alt="" width="1080" height="1440"/><div><strong>Кладка</strong><p>Стены внутри каркаса.</p></div></li><li><img src="/stroy-site/projects/aina-lake/source/aina-okna.webp" alt="" width="1080" height="1440"/><div><strong>Остекление</strong><p>Профиль Therminal и мультифункциональные стеклопакеты.</p></div></li><li><img src="/stroy-site/projects/aina-lake/source/aina-fasad.webp" alt="" width="1080" height="1440"/><div><strong>Фасад</strong><p>Облицовка с рельефной фактурой.</p></div></li></ol><h4>Готовый объект</h4><div class="aina-modal-shots"><img src="/stroy-site/projects/aina-lake/source/aina-g-terrace.webp" alt="Изогнутый витраж ресторана и столики на террасе" width="1080" height="1440"/><img src="/stroy-site/projects/aina-lake/source/aina-g-entrance.webp" alt="Главный вход с вывеской Aina Lake и стеклянными дверями" width="1080" height="1440"/><img src="/stroy-site/projects/aina-lake/source/aina-g-corner.webp" alt="Угловое остекление на верхнем этаже" width="1080" height="1440"/><img src="/stroy-site/projects/aina-lake/source/aina-g-pool.webp" alt="Лежаки у бассейна" width="1080" height="1440"/></div><h4>Зимой держит тепло, летом защищает от солнца</h4><p>На Aina Lake стоят профили Therminal и энергосберегающие мультифункциональные стеклопакеты. Стекло не выпускает тепло в холода и сдерживает солнечный жар летом.</p><h4>Видео с объекта</h4><div class="aina-modal-films"><figure><video src="/stroy-site/projects/aina-lake/source/aina-final.mp4" poster="/stroy-site/projects/aina-lake/source/aina-final.webp" muted playsinline controls preload="none" aria-label="Витражи, двери и перила"></video><figcaption>Витражи, двери и перила</figcaption></figure><figure><video src="/stroy-site/projects/aina-lake/source/aina-tour.mp4" poster="/stroy-site/projects/aina-lake/source/aina-tour.webp" muted playsinline controls preload="none" aria-label="Прогулка по курорту"></video><figcaption>Прогулка по курорту</figcaption></figure><figure><video src="/stroy-site/projects/aina-lake/source/aina-video.mp4" poster="/stroy-site/projects/aina-lake/source/aina-video.webp" muted playsinline controls preload="none" aria-label="Как шла стройка"></video><figcaption>Как шла стройка</figcaption></figure></div><h4>Строите отель, кафе или дом?</h4><p>Пришлите чертёж, эскиз или просто фото участка. Приедем на бесплатный замер и посчитаем точную стоимость.</p><p class="aina-modal-contacts"><a class="btn btn-primary" href="https://wa.me/77761111140?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D0%BB%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%20Aina%20Lake%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%81%D0%B2%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a> <a class="link-line" href="tel:+77761111140">+7 (776) 111-11-40</a></p><p class="aina-project-meta"><a class="link-line" href="https://www.instagram.com/aluminum.center.kz" target="_blank" rel="noopener noreferrer">Instagram</a> · Алматы, Таттимбета 416 · © Aluminum Center</p></div></div></article>';
 
   var HOUSE_HTML =
     '<article id="country-house" class="aina-project" data-slider-ready="1" data-portfolio="3">' +
@@ -209,12 +183,25 @@
   function fillModalGallery(root) {
     var dialog = root.querySelector(".aina-modal-dialog");
     if (!dialog || dialog.querySelector(".aina-modal-gallery")) return;
+    if (root.id === "aina-lake" && dialog.querySelector(".aina-modal-films")) return;
     var gallery = document.createElement("div");
     gallery.className = "aina-modal-gallery";
-    root.querySelectorAll(".aina-slide img").forEach(function (img) {
-      var copy = document.createElement("img");
-      copy.src = img.getAttribute("src");
-      copy.alt = img.getAttribute("alt") || "";
+    root.querySelectorAll(".aina-slide img, .aina-slide video").forEach(function (media) {
+      var copy;
+      if (media.tagName === "VIDEO") {
+        copy = document.createElement("video");
+        copy.src = media.getAttribute("src");
+        if (media.getAttribute("poster")) copy.poster = media.getAttribute("poster");
+        copy.muted = true;
+        copy.playsInline = true;
+        copy.controls = true;
+        copy.preload = "none";
+        copy.setAttribute("aria-label", media.getAttribute("aria-label") || "");
+      } else {
+        copy = document.createElement("img");
+        copy.src = media.getAttribute("src");
+        copy.alt = media.getAttribute("alt") || "";
+      }
       gallery.appendChild(copy);
     });
     var title = dialog.querySelector("h3");
@@ -271,7 +258,10 @@
     var current = document.getElementById("aina-lake");
     if (!current) {
       grid.insertAdjacentHTML("beforebegin", PROJECT_HTML);
-    } else if (!current.querySelector("[data-slider]")) {
+    } else if (
+      !current.querySelector("[data-slider]") ||
+      !current.querySelector('video[src*="aina-loop.mp4"]')
+    ) {
       current.outerHTML = PROJECT_HTML;
     }
     ensureNamedProject("country-house", HOUSE_HTML, "aina-lake");
@@ -303,13 +293,28 @@
       dots.appendChild(dot);
     });
 
+    function pauseSlideVideos() {
+      slider.querySelectorAll("video").forEach(function (video) {
+        video.pause();
+      });
+    }
+
+    function playActiveVideo() {
+      var video = slides[index] && slides[index].querySelector("video[data-autoplay]");
+      if (!video) return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      video.play().catch(function () {});
+    }
+
     function go(next) {
+      pauseSlideVideos();
       index = (next + slides.length) % slides.length;
       var width = slider.querySelector(".aina-slider-viewport").clientWidth;
       track.style.transform = "translateX(" + -index * width + "px)";
       Array.prototype.forEach.call(dots.children, function (dot, i) {
         dot.classList.toggle("is-active", i === index);
       });
+      playActiveVideo();
     }
 
     window.addEventListener("resize", function () {
@@ -332,19 +337,49 @@
       if (Math.abs(dx) > 40) go(index + (dx < 0 ? 1 : -1));
     }, { passive: true });
 
+    slider.querySelectorAll(".aina-slide video").forEach(function (video) {
+      var playBtn = document.createElement("button");
+      playBtn.type = "button";
+      playBtn.className = "aina-slide-play";
+      playBtn.setAttribute("aria-label", "Смотреть видео");
+      playBtn.textContent = "▶";
+      video.parentNode.appendChild(playBtn);
+      function syncPlay() {
+        playBtn.hidden = !video.paused;
+      }
+      playBtn.addEventListener("click", function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        if (video.paused) video.play().catch(function () {});
+        else video.pause();
+      });
+      video.addEventListener("play", syncPlay);
+      video.addEventListener("pause", syncPlay);
+      video.addEventListener("ended", syncPlay);
+      syncPlay();
+    });
+
     go(0);
 
     fillModalGallery(root);
 
     var modal = root.querySelector(".aina-modal");
+    function pauseModalVideos() {
+      modal.querySelectorAll("video").forEach(function (video) {
+        video.pause();
+      });
+    }
     function openModal() {
+      pauseSlideVideos();
       modal.hidden = false;
       document.body.style.overflow = "hidden";
       modal.querySelector(".aina-modal-close").focus();
     }
     function closeModal() {
+      pauseModalVideos();
       modal.hidden = true;
       document.body.style.overflow = "";
+      playActiveVideo();
     }
     var openBtn = root.querySelector("[data-project-open], [data-aina-open]");
     if (openBtn) openBtn.addEventListener("click", openModal);
@@ -357,6 +392,9 @@
     if (event.key !== "Escape") return;
     document.querySelectorAll(".aina-modal").forEach(function (modal) {
       if (!modal.hidden) {
+        modal.querySelectorAll("video").forEach(function (video) {
+          video.pause();
+        });
         modal.hidden = true;
         document.body.style.overflow = "";
       }

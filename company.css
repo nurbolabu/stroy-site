@@ -228,7 +228,8 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.aina-slide img {
+.aina-slide img,
+.aina-slide video {
   display: block;
   width: 100%;
   height: 100%;
@@ -236,25 +237,52 @@
   object-position: center 58%;
 }
 
+.aina-slide video {
+  background: #12161c;
+}
+
+.aina-slide-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  width: 64px;
+  height: 64px;
+  border: 1px solid var(--accent-2);
+  border-radius: 50%;
+  background: #0f1115cc;
+  color: var(--accent-2);
+  font-size: 22px;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+}
+
+.aina-slide-play[hidden] {
+  display: none;
+}
+
+.aina-slide-video {
+  position: relative;
+}
+
 .aina-slide.aina-slide-portrait img {
   object-fit: cover;
   object-position: center 42%;
 }
 
-#aina-lake .aina-slide img {
-  object-position: center 62%;
+#aina-lake .aina-slide img,
+#aina-lake .aina-slide video {
+  object-position: center center;
 }
 
-#aina-lake .aina-slide-facade img {
-  object-position: 58% 42%;
+#aina-lake .aina-slider-dots {
+  bottom: 58px;
+  gap: 6px;
 }
 
-#aina-lake .aina-slide-portrait img {
-  object-position: center 48%;
-}
-
-#aina-lake .aina-slide-pool img {
-  object-position: center 50%;
+#aina-lake .aina-slider-dot {
+  width: 7px;
+  height: 7px;
 }
 
 #warehouse .aina-slide img {
@@ -377,7 +405,8 @@
   margin: 18px 0 16px;
 }
 
-.aina-modal-gallery img {
+.aina-modal-gallery img,
+.aina-modal-gallery video {
   display: block;
   width: 100%;
   height: auto;
@@ -387,20 +416,126 @@
   background: #12161c;
 }
 
-.aina-modal-gallery img[src*="aina-lake/pool-yurts"] {
-  object-position: center 62%;
+.aina-modal-dialog h4 {
+  margin: 28px 0 10px;
+  color: var(--text);
+  font-size: var(--fs-h3);
+  font-weight: 500;
+  line-height: var(--lh-h3);
+  letter-spacing: var(--ls-h3);
 }
 
-.aina-modal-gallery img[src*="aina-lake/facade"] {
-  object-position: 58% 42%;
+.aina-modal-dialog .btn {
+  margin: 8px 0 4px;
 }
 
-.aina-modal-gallery img[src*="aina-lake/restaurant"] {
-  object-position: center 48%;
+.aina-modal-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0 8px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
 
-.aina-modal-gallery img[src*="aina-lake/pool-rail"] {
-  object-position: center 50%;
+.aina-modal-facts div {
+  padding: 16px 8px 16px 0;
+}
+
+.aina-modal-facts dt {
+  color: var(--accent-2);
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 300;
+  line-height: 1;
+}
+
+.aina-modal-facts dd {
+  margin: 8px 0 0;
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  line-height: 1.4;
+}
+
+.aina-modal-pairs,
+.aina-modal-shots,
+.aina-modal-films {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0 8px;
+}
+
+.aina-modal-pairs figure,
+.aina-modal-films figure {
+  margin: 0;
+}
+
+.aina-modal-pairs img,
+.aina-modal-shots img,
+.aina-modal-films video,
+.aina-modal-stages img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  background: #12161c;
+}
+
+.aina-modal-pairs figcaption,
+.aina-modal-films figcaption {
+  margin-top: 8px;
+  color: var(--text-2);
+  font-size: var(--fs-small);
+}
+
+.aina-modal-stages {
+  display: grid;
+  gap: 14px;
+  margin: 12px 0 8px;
+  padding: 0;
+  list-style: none;
+  counter-reset: aina-stage;
+}
+
+.aina-modal-stages li {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  counter-increment: aina-stage;
+}
+
+.aina-modal-stages img {
+  aspect-ratio: 1 / 1;
+}
+
+.aina-modal-stages strong {
+  display: block;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.aina-modal-stages strong::before {
+  content: counter(aina-stage, decimal-leading-zero) "  ";
+  color: var(--accent);
+}
+
+.aina-modal-stages p {
+  margin: 6px 0 0;
+}
+
+.aina-modal-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-top: 12px;
+}
+
+.aina-modal-dialog a.link-line {
+  color: var(--accent-2);
 }
 
 .aina-modal-close {
@@ -457,9 +592,21 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .aina-modal-gallery img {
+  .aina-modal-gallery img,
+  .aina-modal-gallery video {
     height: auto;
     aspect-ratio: 1 / 1;
+  }
+
+  .aina-modal-facts,
+  .aina-modal-pairs,
+  .aina-modal-shots,
+  .aina-modal-films {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .aina-modal-stages li {
+    grid-template-columns: 72px minmax(0, 1fr);
   }
 }
 
